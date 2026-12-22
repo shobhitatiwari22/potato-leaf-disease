@@ -49,6 +49,5 @@ A 3-block Convolutional Neural Network (CNN) built from scratch with TensorFlow/
 
 ---
 
-## 🚀 Future Improvements
-
-• Address the Potato___healthy class imbalance (152 images vs. 1,000 per blight class) using class_weight.
+## 👤 Author
+*   **Shobhita Tiwari**
